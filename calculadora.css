@@ -1,0 +1,27 @@
+table {
+
+    border: 10px solid #16A2B8;
+    background-color: #DDDDDD;
+    padding: 5px;
+
+}
+
+button {
+
+    background-color: #6C757D;
+    color: white;
+    width: 45px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+
+}
+
+input {
+
+    width: 188px;
+    height: 30px;
+    border: none;
+    text-align: right;
+
+}

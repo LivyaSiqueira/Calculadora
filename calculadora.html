@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+<link rel="stylesheet" href="calculadora.css">
+</head>
+<body>
+
+    <center>
+    <table>
+<tr>
+    <td colspan="4"><input type="text" id="visor" readonly></td>
+</tr>
+<tr>
+
+    <td><button type="button" onclick="limpa()">AC</button></td>
+    <td><button type="button">PHP</button></td>
+    
+</tr>
+<tr>
+
+    <td><button type="button" onclick="plot(7)">7</button></td>
+    <td><button type="button" onclick="plot(8)">8</button></td>
+    <td><button type="button" onclick="plot(9)">9</button></td>
+    <td><button type="button" onclick="operacao('/')">÷</button></td>
+
+</tr>
+<tr>
+
+    <td><button type="button" onclick="plot(6)">6</button></td>
+    <td><button type="button" onclick="plot(5)">5</button></td>
+    <td><button type="button" onclick="plot(4)">4</button></td>
+    <td><button type="button" onclick="operacao('*')">×</button></td>
+
+</tr>
+<tr>
+
+    <td><button type="button" onclick="plot(1)">1</button></td>
+    <td><button type="button" onclick="plot(2)">2</button></td>
+    <td><button type="button" onclick="plot(3)">3</button></td>
+    <td><button type="button" onclick="operacao('-')">-</button></td>
+
+</tr>
+<tr>
+
+    <td><button type="button" onclick="plot(0)">0</button></td>
+    <td><button type="button" onclick="plot('.')">.</button></td>
+    <td><button type="button" onclick="calcular()">=</button></td>
+    <td><button type="button" onclick="operacao('+')">+</button></td>
+
+</tr>
+    </table>
+</center>
+
+<script src="calculadora.js"></script>
+
+</body>
+</html>
